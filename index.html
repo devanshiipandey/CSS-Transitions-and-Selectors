@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Blog.com</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Times New Roman', Times, serif;
+}
+
+section {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 15%;
+    height: 100vh;
+    background-color: black;
+    padding: 0;
+    overflow-y: auto;
+}
+
+.nav-button {
+    background-color: blue;
+    justify-content: center;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    margin-bottom: 2px;
+    cursor: pointer;
+    position: relative;
+    width: 100%;
+}
+
+.nav-button:hover {
+    background-color: #a67c00;
+    border: 0px solid black;
+}
+
+.nav-button-box {
+    width: 100%;
+}
+
+.dropdown {
+    display: none;
+    background-color: darkgoldenrod;
+}
+
+.nav-button-box:hover .dropdown {
+    display: block;
+}
+
+.dropdown a {
+    display: block;
+    width: 100%;
+    padding: 2px;
+    text-align: center;
+    text-decoration: none;
+    color: blue;
+}
+
+.dropdown a:hover {
+    background-color: blue;
+    color: black;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 15%;
+    width: 85%;
+    height: 90px;
+    background-color: red;
+    border: 1px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    z-index: 1000;
+}
+
+main {
+    margin-left: 15%;
+    padding: 110px 20px 20px 20px;
+}
+
+main h1 {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.articles {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    text-align: justify;
+    gap: 40px;
+}
+
+.article {
+    color: #999999;
+    transition: color 2s, transform 2s;
+}
+
+.article:hover {
+    color: black;
+    transform: scale(1.05);
+}
+
+.article p::first-letter {
+    font-family: "Times New Roman";
+    font-size: 36px;
+}
+
+.contact-info {
+    margin-top: 40px;
+}
+
+.thank-you {
+    position: fixed;
+    bottom: 0px;
+    right: 0px;
+    background-color: #add8e6;
+    border: 1px solid black;
+    color: darkblue;
+    text-decoration: underline;
+    padding: 20px 30px;
+    font-size: 25px;
+}
+</style>
+</head>
+
+<body>
+
+<section>
+
+    <div class="nav-button-box">
+        <div class = "nav-button">Recent Articles</div>
+        <div class="dropdown">
+            <a href="#article1">Article 1</a>
+            <a href="#article2">Article 2</a>
+            <a href="#article3">Article 3</a>
+            <a href="#article4">Article 4</a>
+            <a href="#article5">Article 5</a>
+            <a href="#article6">Article 6</a>
+            <a href="#article7">Article 7</a>
+            <a href="#article8">Article 8</a>
+            <a href="#article9">Article 9</a>
+            <a href="#article10">Article 10</a>
+        </div>
+    </div>
+
+    <div class="nav-button">Services</div>
+    <div class="nav-button">Mission</div>
+    <div class="nav-button">About Us</div>
+
+</section>
+
+<header>My Blog.com</header>
+
+<main>
+
+<h1>Recent Journal Articles</h1>
+
+<div class="articles">
+
+    <div class="article" id="article1">
+        <h2>Article 1</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque eros magna, efficitur a facilisis id, venenatis in elit. Nulla dictum vel metus at auctor. Integer venenatis pretium mauris id ultrices. Duis sagittis ligula eget erat hendrerit, ut lobortis libero mollis. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed molestie vehicula quam, non accumsan odio pulvinar ac. Quisque placerat, lorem sed mattis rhoncus, purus tortor sodales tortor, sed viverra turpis orci in neque. Fusce ullamcorper euismod diam tincidunt vehicula. Quisque id dui tincidunt, porta tortor id, mattis quam. Donec et feugiat ipsum. Morbi sapien leo, mattis quis magna eget, vehicula tempus mauris</p>
+        <a href="https://www.google.com">Read More...</a>
+        <img src = "https://image2url.com/r2/default/images/1770778584200-5c0afbe3-4cfa-4857-b4b9-9e08b40986ed.png">    
+    </div>
+
+    <div class="article" id="article2">
+        <h2>Article 2</h2>
+        <p>Sed sed neque eget justo venenatis rutrum vitae quis ante. Sed ut iaculis dui, eget commodo nisi. Etiam et arcu ipsum. Praesent porta eu nisi a malesuada. Nunc cursus facilisis ligula, in porttitor nisl pulvinar ultrices. Pellentesque consectetur venenatis ex, non lacinia metus lobortis vel. Cras dui urna, dapibus non ante quis, tristique egestas ex. Fusce ornare, neque in interdum condimentum, justo magna accumsan nunc, vitae feugiat felis tellus vitae justo. In hac habitasse platea dictumst. Sed id magna feugiat, condimentum leo venenatis, tempor quam. Pellentesque mattis scelerisque turpis efficitur fermentum. Cras eu metus bibendum, egestas arcu non, aliquet elit. Morbi ullamcorper mauris aliquet eros eleifend, ac gravida turpis viverra. Cras lacinia leo a est sagittis, nec commodo felis volutpat</p>
+        <a href="https://www.google.com">Read More...</a>
+        <img src = "https://image2url.com/r2/default/images/1770778584200-5c0afbe3-4cfa-4857-b4b9-9e08b40986ed.png">    
+    </div>
+
+    <div class="article" id="article3">
+        <h2>Article 3</h2>
+        <p>Vivamus lectus ante, venenatis sed placerat id, pretium a est. Nulla facilisi. Curabitur vestibulum malesuada lectus, nec gravida nibh blandit ultrices. Curabitur euismod neque eget volutpat lacinia. Donec dictum luctus placerat. Vestibulum et mi quis tortor congue suscipit non at libero. Sed accumsan blandit ex vitae tempor. Nunc vel ligula sapien. Pellentesque sit amet justo nec quam gravida pellentesque. Sed eget consequat ligula. Maecenas et nunc sed ligula pellentesque blandit id nec risus. Duis posuere nisi nibh, fringilla aliquet neque luctus ullamcorper</p>
+        <a href="https://www.google.com">Read More...</a>
+        <img src = "https://image2url.com/r2/default/images/1770778584200-5c0afbe3-4cfa-4857-b4b9-9e08b40986ed.png">    
+    </div>
+
+    <div class="article" id="article4">
+        <h2>Article 4</h2>
+        <p>Proin mi ipsum, egestas in diam nec, volutpat scelerisque est. Proin quis ullamcorper lorem. Quisque fringilla non magna ac suscipit. Sed scelerisque, massa ut aliquam faucibus, nisi ante volutpat velit, vel pretium mi erat ut ante. Pellentesque quis tincidunt sem, vel semper libero. Praesent ac diam diam. Etiam tristique pellentesque arcu eget congue. Curabitur sed felis lorem. Vivamus elementum posuere tempor. Quisque lacus massa, auctor nec ex in, egestas ultrices ex. Morbi interdum congue libero, ut rhoncus sapien posuere vitae. Cras pellentesque dignissim ullamcorper. Nunc in aliquam sem. Fusce porttitor, metus non commodo ullamcorper, lacus metus convallis eros, vel mollis mauris lorem egestas leo. Nam ex augue, gravida at vehicula vitae, tincidunt nec dui</p>
+        <a href="https://www.google.com">Read More...</a>
+        <img src = "https://image2url.com/r2/default/images/1770778584200-5c0afbe3-4cfa-4857-b4b9-9e08b40986ed.png">    
+    </div>
+
+    <div class="article" id="article5">
+        <h2>Article 5</h2>
+        <p>Sed suscipit vestibulum felis ut aliquam. Pellentesque tincidunt justo non velit consectetur consectetur. Etiam malesuada massa et felis placerat tincidunt. Nam mollis cursus odio, eget interdum neque feugiat eu. Duis non neque vel lacus commodo hendrerit. Nullam erat leo, tempor id malesuada vel, lacinia in justo. Mauris tincidunt facilisis purus, et auctor velit sagittis ut. Cras at consequat turpis, at tempus augue. Integer maximus, est ac aliquet aliquet, massa odio elementum magna, sed sollicitudin nibh nisi id velit. Nunc volutpat vel risus sed aliquet</p>
+        <a href="https://www.google.com">Read More...</a>
+        <img src = "https://image2url.com/r2/default/images/1770778584200-5c0afbe3-4cfa-4857-b4b9-9e08b40986ed.png">    
+    </div>
+
+    <div class="article" id="article6">
+        <h2>Article 6</h2>
+        <p>Phasellus nunc sapien, dignissim in magna id, egestas condimentum erat. Fusce ac consectetur velit, ac iaculis nisi. Pellentesque volutpat mi non arcu sodales, id euismod sem pulvinar. Curabitur id mauris et metus faucibus aliquam ac eget arcu. Sed tristique bibendum sem, sed convallis erat. Proin hendrerit sem ac aliquam pellentesque. Vestibulum odio nibh, consequat pharetra laoreet eu, fringilla quis nulla. Phasellus scelerisque ultrices aliquam. Sed tristique ut nulla at molestie. In hac habitasse platea dictumst. Sed facilisis sem erat, malesuada imperdiet quam egestas non. Maecenas rhoncus sed dui ac interdum. In semper dolor cursus enim hendrerit scelerisque. Donec luctus eleifend convallis. Aenean lacinia pharetra tellus vel sodales</p>
+        <a href="https://www.google.com">Read More...</a>
+        <img src = "https://image2url.com/r2/default/images/1770778584200-5c0afbe3-4cfa-4857-b4b9-9e08b40986ed.png"> 
+    </div>
+
+    <div class="article" id="article7">
+        <h2>Article 7</h2>
+        <p>Mauris tempus ligula euismod massa commodo vehicula. Praesent euismod feugiat posuere. Etiam convallis tellus quis eleifend pulvinar. Nullam tempor, turpis tincidunt sagittis suscipit, velit enim iaculis leo, nec egestas sapien erat vitae velit. Aenean ullamcorper, ipsum vitae venenatis dapibus, neque elit ultricies turpis, non volutpat lorem erat eget dolor. Proin massa erat, consectetur a varius scelerisque, pulvinar quis risus. Proin vitae mollis odio, et molestie dolor</p>
+        <a href="https://www.google.com">Read More...</a>
+        <img src = "https://image2url.com/r2/default/images/1770778584200-5c0afbe3-4cfa-4857-b4b9-9e08b40986ed.png">
+    </div>
+
+    <div class="article" id="article8">
+        <h2>Article 8</h2>
+        <p>Integer at ligula semper, viverra enim et, malesuada urna. Praesent porttitor, eros ut pellentesque imperdiet, metus eros eleifend felis, eu tempor felis odio at turpis. Suspendisse potenti. Proin sollicitudin placerat orci, a aliquam massa molestie vitae. Praesent vehicula, odio efficitur viverra pharetra, arcu nibh suscipit purus, tempor porttitor eros odio vel ante. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vivamus eget viverra nulla. Fusce vulputate gravida velit, et ullamcorper elit efficitur at. Nullam pharetra in orci iaculis semper. Nam fringilla urna et sem semper, et interdum eros volutpat. In sodales ipsum nec leo placerat convallis. Donec tristique mauris id lacinia consequat. Ut at molestie elit. Curabitur suscipit posuere orci. Pellentesque eget ex malesuada, convallis odio quis, lobortis sem</p>
+        <a href="https://www.google.com">Read More...</a>
+        <img src = "https://image2url.com/r2/default/images/1770778584200-5c0afbe3-4cfa-4857-b4b9-9e08b40986ed.png">
+    </div>
+
+    <div class="article" id="article9">
+        <h2>Article 9</h2>
+        <p>Sed at augue nec turpis condimentum vulputate. Donec tincidunt, turpis dapibus viverra vehicula, dui lectus gravida justo, et rhoncus arcu ante in augue. Vivamus odio dolor, eleifend non mi venenatis, cursus suscipit diam. Curabitur sodales orci fringilla, tempor neque at, commodo turpis. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Donec venenatis elit vitae posuere congue. Morbi ac pretium magna. Phasellus blandit sem ac sollicitudin porttitor. In ut diam non libero mattis volutpat. Nam porta condimentum lacus a venenatis. Donec accumsan ultrices ornare. Interdum et malesuada fames ac ante ipsum primis in faucibus</p>
+        <a href="https://www.google.com">Read More...</a>
+        <img src = "https://image2url.com/r2/default/images/1770778584200-5c0afbe3-4cfa-4857-b4b9-9e08b40986ed.png">
+    </div>
+
+    <div class="article" id="article10">
+        <h2>Article 10</h2>
+        <p>Sed erat elit, maximus ut ullamcorper vitae, mattis vel ante. Donec tempus a libero et consectetur. Integer quis erat sit amet sem fringilla bibendum. Nullam venenatis purus eget porttitor fringilla. Donec porta magna id vehicula ultrices. Proin sollicitudin gravida aliquet. Nullam ac accumsan sapien. Vestibulum euismod dictum nibh et imperdiet. Nunc lobortis lorem velit, convallis rhoncus tellus tincidunt eu. Donec tortor risus, lobortis in tempor ac, tempor in est. Cras sagittis, sapien a vestibulum elementum, magna magna commodo ante, in faucibus elit sem at diam. Praesent auctor mi sed dolor ultricies, vel blandit magna venenatis. Aenean luctus, lacus vel varius mollis, urna nulla sodales purus, ut fringilla sem ipsum a justo. Sed ac diam sed arcu consequat dignissim. Vivamus viverra at massa eget egestas</p>
+        <a href="https://www.google.com">Read More...</a>
+        <img src = "https://image2url.com/r2/default/images/1770778584200-5c0afbe3-4cfa-4857-b4b9-9e08b40986ed.png">
+    </div>
+
+</div>
+
+ <div class="contact-info">
+            <h3>Contact Us!</h3>
+            <p>Phone: (555) 123-1234</p>
+            <p>Email: <a href = "contact@myDomain.com">contact@myDomain.com</a></p>
+            <p>Address: 111 Fictional Place</p>
+            <p>Line 2: Orlando, FL, 32825</p>
+        </div>
+
+</main>
+
+<div class="thank-you">
+    Thank you for visiting!
+</div>
+
+</body>
+</html>
